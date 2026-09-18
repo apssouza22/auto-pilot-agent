@@ -9,6 +9,8 @@ If this saves you time, consider giving it a star. It helps others discover the 
 
 📖 **[Read the full article](ARTICLE.md)**: Building Personal AI Assistants for Work - a deep dive into leveraging AI coding assistants, Playwright-based browser sessions, and specialized agents to build sophisticated personal work assistants.
 
+![Two-layer architecture — specialized agents on shared tool and browser infrastructure](assets/diagrams/two-layer-architecture.drawio.png)
+
 ## The Idea
 
 Most employees cannot install a new automation platform, register Slack or GitHub apps, add webhooks, or wait for 
