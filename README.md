@@ -2,6 +2,8 @@
 
 **A local-first stack for building a personal AI assistant to assist you in your daily work.**
 
+![High-level integrations — coding agent, browser sessions, desktop apps, and tool access](assets/diagrams/high-level-integrations.png)
+
 Use the coding agents, browser sessions, desktop apps and tool access you already have.
 No new company-wide automation platform, no admin-approved Slack app, no webhooks, and no IT project required.
 
